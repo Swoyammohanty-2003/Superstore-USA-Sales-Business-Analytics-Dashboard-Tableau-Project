@@ -44,7 +44,6 @@ The dashboard allows users to explore these metrics across product categories, s
 |---|---|
 | Tableau Workbook | Interactive dashboard and solution |
 | Dataset | Superstore USA source data |
-| Dashboard Screenshot | Final dashboard preview |
 | Dashboard Walkthrough | Video demonstration |
 | README.md | Project documentation |
 
@@ -53,10 +52,6 @@ The dashboard allows users to explore these metrics across product categories, s
 Watch the video demonstration to explore the dashboard's metric selection, filters, chart interactions, and dynamic visualizations.
 
 [▶ Watch Dashboard Walkthrough](PASTE_YOUR_GITHUB_VIDEO_URL_HERE)
-
-## 🖼️ Dashboard Preview
-
-![Superstore USA Retail Analytics Dashboard]("D:\EXCELR\MODULES-4\TABLEAU\Tableau assignmnets\Retail Dashboard.png")
 
 ## 🚀 How to Explore the Project
 
