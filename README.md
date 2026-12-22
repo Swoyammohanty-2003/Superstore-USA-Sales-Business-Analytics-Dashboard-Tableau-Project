@@ -51,7 +51,7 @@ The dashboard allows users to explore these metrics across product categories, s
 
 Watch the video demonstration to explore the dashboard's metric selection, filters, chart interactions, and dynamic visualizations.
 
-[▶ Watch Dashboard Walkthrough](PASTE_YOUR_GITHUB_VIDEO_URL_HERE)
+[▶ Watch Dashboard Walkthrough](https://github.com/user-attachments/assets/2445dc51-4d5a-4da7-a7d2-043135e9ed43)
 
 ## 🚀 How to Explore the Project
 
